@@ -1,0 +1,668 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Para Laura Sofía 🌸</title>
+  <link rel="icon" type="image/png" href="img/favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400;1,700&family=Nunito:wght@300;400;600;700;800&family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300;1,400&display=swap" rel="stylesheet">
+  <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.9.3/dist/confetti.browser.min.js"></script>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <div id="petals-container"></div>
+
+  <!-- ══════════════════════════════════════════
+       SECCIÓN 1 · HERO
+  ══════════════════════════════════════════════ -->
+  <section id="hero" class="section hero-section">
+    <div class="hero-aurora"></div>
+    <div class="hero-aurora hero-aurora--2"></div>
+    <div class="hero-aurora hero-aurora--3"></div>
+
+    <!-- Imágenes flotantes de personajes -->
+    <img class="hero-char hero-char--iso"  src="img/isoxclove.png"        alt="" aria-hidden="true">
+    <img class="hero-char hero-char--bt1"  src="icon_bt21/icons8-bt21-100.png"   alt="" aria-hidden="true">
+    <img class="hero-char hero-char--bt2"  src="icon_bt21/icons8-bt21-100-3.png" alt="" aria-hidden="true">
+    <img class="hero-char hero-char--v1"   src="Valo_ico/iso_love.png"    alt="" aria-hidden="true">
+    <img class="hero-char hero-char--v2"   src="Valo_ico/jett_sentada.png" alt="" aria-hidden="true">
+    <img class="hero-char hero-char--bt3"  src="icon_bt21/icons8-bt21-100-5.png" alt="" aria-hidden="true">
+
+    <!-- Destellos decorativos -->
+    <span class="hero-star s1">✦</span>
+    <span class="hero-star s2">✧</span>
+    <span class="hero-star s3">♡</span>
+    <span class="hero-star s4">✦</span>
+    <span class="hero-star s5">✧</span>
+
+    <div class="hero-content">
+      <p class="hero-eyebrow">✦ para la persona que cambio mi vida ✦</p>
+      <h1 class="hero-title">
+        Para <em>Laura Sofía</em>Lizcano Pérez
+      </h1>
+      <p class="hero-subtitle">Desde que estas en mi historia, todo ha sido mas especial.<br>Quiero que veas detenidamente</p>
+      <button class="hero-cta" onclick="scrollToSection('cartas')">
+        <span>Comenzar</span>
+        <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M5 12l7 7 7-7"/></svg>
+      </button>
+    </div>
+  </section>
+
+  <!-- ── BT21 PEEKABOO (fijos en esquinas inferiores) ─── -->
+  <div class="bt21-peek bt21-peek--left" aria-hidden="true">
+    <img src="icon_bt21/icons8-bt21-100-6.png" alt="" class="bt21-peek-img">
+  </div>
+  <div class="bt21-peek bt21-peek--right" aria-hidden="true">
+    <img src="icon_bt21/icons8-bt21-100-3.png" alt="" class="bt21-peek-img">
+  </div>
+
+  <!-- ══════════════════════════════════════════
+       SECCIÓN 2 · TABLÓN DE CARTAS
+  ══════════════════════════════════════════════ -->
+  <section id="cartas" class="section cartas-section">
+    <!-- BT21 flotantes -->
+    <img class="deco-float df-tl" src="icon_bt21/icons8-bt21-100-2.png"  alt="" aria-hidden="true">
+    <img class="deco-float df-tr" src="icon_bt21/icons8-bt21-100-4.png"  alt="" aria-hidden="true">
+    <img class="deco-float df-bl" src="Valo_ico/sage_caida.png"          alt="" aria-hidden="true">
+    <img class="deco-float df-br" src="Valo_ico/viper_cora.png"          alt="" aria-hidden="true">
+    <img class="deco-float df-ml" src="icon_bt21/icons8-bt21-100-6.png"  alt="" aria-hidden="true">
+    <img class="deco-float df-mr" src="Valo_ico/iso_love.png"            alt="" aria-hidden="true">
+
+    <div class="section-head">
+      <span class="section-tag">✉️ con todo mi amor</span>
+      <h2 class="section-title">Tablón de Cartas</h2>
+      <p class="section-sub">Cada carta, un pedacito de mi corazón</p>
+    </div>
+
+    <div class="cartas-board">
+      <!-- Polaroid izquierda -->
+      <div class="polaroid polaroid--l">
+        <img src="icon_bt21/btsm1.png" alt="">
+        <p>nosotros ♡</p>
+      </div>
+
+      <div class="cartas-grid">
+        <div class="carta-item" onclick="openCarta(0)">
+          <div class="carta-thumb-wrap">
+            <img src="img/carta_1.jpg" class="carta-thumb" alt="">
+            <div class="carta-overlay"><span>💌</span><span class="carta-overlay-text">Abrir</span></div>
+            <img class="carta-sticker" src="icon_bt21/icons8-bt21-100-7.png" alt="">
+          </div>
+        </div>
+        <div class="carta-item" onclick="openCarta(1)">
+          <div class="carta-thumb-wrap">
+            <img src="img/carta_2.jpg" class="carta-thumb" alt="">
+            <div class="carta-overlay"><span>💌</span><span class="carta-overlay-text">Abrir</span></div>
+            <img class="carta-sticker" src="icon_bt21/icons8-bt21-100-8.png" alt="">
+          </div>
+        </div>
+        <div class="carta-item" onclick="openCarta(2)">
+          <div class="carta-thumb-wrap">
+            <img src="img/carta_3.jpg" class="carta-thumb" alt="">
+            <div class="carta-overlay"><span>💌</span><span class="carta-overlay-text">Abrir</span></div>
+            <img class="carta-sticker" src="icon_bt21/icons8-bt21-100-9.png" alt="">
+          </div>
+        </div>
+        <div class="carta-item" onclick="openCarta(3)">
+          <div class="carta-thumb-wrap">
+            <img src="img/carta_4.jpg" class="carta-thumb" alt="">
+            <div class="carta-overlay"><span>💌</span><span class="carta-overlay-text">Abrir</span></div>
+            <img class="carta-sticker" src="icon_bt21/icons8-bt21-100-10.png" alt="">
+          </div>
+        </div>
+        <div class="carta-item" onclick="openCarta(4)">
+          <div class="carta-thumb-wrap">
+            <img src="img/carta_5.jpg" class="carta-thumb" alt="">
+            <div class="carta-overlay"><span>💌</span><span class="carta-overlay-text">Abrir</span></div>
+            <img class="carta-sticker" src="icon_bt21/icons8-bt21-100-11.png" alt="">
+          </div>
+        </div>
+        <div class="carta-item carta-item--serie" onclick="openSerie()">
+          <div class="carta-thumb-wrap">
+            <img src="img/Carta_portada.jpg" class="carta-thumb" alt="">
+            <div class="carta-overlay"><span>📖</span><span class="carta-overlay-text">Leer todo</span></div>
+            <img class="carta-sticker" src="icon_bt21/icons8-bt21-100-16.png" alt="">
+          </div>
+        </div>
+      </div>
+
+      <!-- Polaroid derecha -->
+      <div class="polaroid polaroid--r">
+        <img src="icon_bt21/bts2.png" alt="">
+        <p>momentos únicos ✨</p>
+      </div>
+    </div>
+
+    <!-- Polaroid inferior -->
+    <div class="polaroid polaroid--b">
+      <img src="icon_bt21/bts3.png" alt="">
+      <p>tú y yo ♡</p>
+    </div>
+  </section>
+
+  <!-- MODAL CARTA INDIVIDUAL -->
+  <div class="carta-modal" id="carta-modal" onclick="closeCarta(event)">
+    <div class="carta-modal-inner">
+      <img class="modal-bt21 modal-bt21--tl" src="icon_bt21/icons8-bt21-100-12.png" alt="">
+      <img class="modal-bt21 modal-bt21--tr" src="icon_bt21/icons8-bt21-100-13.png" alt="">
+      <img class="modal-bt21 modal-bt21--bl" src="icon_bt21/icons8-bt21-100-14.png" alt="">
+      <img class="modal-bt21 modal-bt21--br" src="icon_bt21/icons8-bt21-100-15.png" alt="">
+      <div class="carta-modal-scroll">
+        <div class="carta-modal-num" id="modal-num">01</div>
+        <div class="carta-modal-img-wrap">
+          <img id="modal-img" src="" alt="Carta" class="carta-modal-img">
+        </div>
+        <div class="carta-modal-text">
+          <div class="carta-modal-eyebrow">✉️ Lo que significa esta carta</div>
+          <p id="modal-story" class="carta-modal-story"></p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- MODAL CARTA SERIE -->
+  <div class="serie-modal" id="serie-modal" onclick="closeSerie(event)">
+    <div class="serie-modal-inner">
+      <img class="modal-bt21 modal-bt21--tl" src="icon_bt21/icons8-bt21-100-2.png" alt="">
+      <img class="modal-valo modal-valo--tr"  src="Valo_ico/clove_tritste.png"      alt="">
+      <div class="serie-modal-head">
+        <span class="serie-modal-eyebrow">Una carta, cinco páginas</span>
+        <h3 class="serie-modal-title">Toda mi historia en palabras</h3>
+      </div>
+      <div class="serie-carousel">
+        <button class="serie-nav serie-nav--prev" onclick="serieNav(-1)" aria-label="Anterior">‹</button>
+        <div class="serie-carousel-track">
+          <img class="serie-page" id="serie-img" src="" alt="">
+        </div>
+        <button class="serie-nav serie-nav--next" onclick="serieNav(1)" aria-label="Siguiente">›</button>
+      </div>
+      <div class="serie-dots" id="serie-dots"></div>
+      <div class="serie-modal-text">
+        <div class="carta-modal-eyebrow">✉️ Lo que significa esta carta</div>
+        <p class="carta-modal-story">
+          Esta es un conjunto de cartas, me gusto mucho hacertelas. La escribí en
+          varias hojas porque lo que siento por ti no me cupo en una sola página.
+          Quería que tuvieras algo completo, algo que pudieras leer de principio a
+          fin y entender, sin ninguna duda, todo lo que has significado para mí.
+          Cada página tiene un pedazo distinto de mi corazón, pero todas dicen
+          lo mismo de fondo, te amo, Sofía, y lo de nosotros todavia empieza.
+        </p>
+      </div>
+    </div>
+  </div>
+
+  <!-- ══════════════════════════════════════════
+       SECCIÓN 3 · TRIVIA
+  ══════════════════════════════════════════════ -->
+  <section id="trivia" class="section trivia-section">
+    <img class="deco-float df-trivia-l" src="Valo_ico/iso_serio.png"   alt="" aria-hidden="true">
+    <img class="deco-float df-trivia-r" src="Valo_ico/neon.png"        alt="" aria-hidden="true">
+    <img class="deco-float df-trivia-b" src="icon_bt21/icons8-bt21-100-16.png" alt="" aria-hidden="true">
+
+    <div class="section-head">
+      <span class="section-tag">🎮 juguemos</span>
+      <h2 class="section-title">¿Cuánto nos conocemos?</h2>
+      <p class="section-sub">5 preguntas especiales solo para ti, Sofía 💕</p>
+    </div>
+
+    <div class="trivia-container">
+      <div class="trivia-bar-wrap">
+        <div class="trivia-progress-bar">
+          <div class="trivia-progress-fill" id="trivia-progress"></div>
+        </div>
+        <p class="trivia-progress-text">Pregunta <span id="q-current">1</span> de 5</p>
+      </div>
+
+      <div id="trivia-game"></div>
+
+      <!-- Pantalla de respuesta correcta con evidencia -->
+      <div id="trivia-evidence" class="trivia-evidence hidden"></div>
+
+      <!-- Pantalla final -->
+      <div id="trivia-success" class="trivia-success hidden">
+        <div class="success-sparkle">✨</div>
+        <div class="trivia-final-score" id="trivia-final-score"></div>
+        <img class="trivia-final-img" src="Cuestionario/final.png" alt="Final">
+        <p class="trivia-final-msg">¡Sofía lo sabe todo! Esto demuestra que lo nuestro es real 🌸</p>
+        <button class="cta-btn small" onclick="scrollToSection('reasons')">Continuar ↓</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════════
+       SECCIÓN 4 · 100 COSAS
+  ══════════════════════════════════════════════ -->
+  <section id="reasons" class="section reasons-section">
+    <img class="deco-float df-reasons-l" src="Valo_ico/jett_dagas.png"  alt="" aria-hidden="true">
+    <img class="deco-float df-reasons-r" src="Valo_ico/iso_evori.png"   alt="" aria-hidden="true">
+    <img class="deco-float df-reasons-t" src="icon_bt21/icons8-bt21-100.png" alt="" aria-hidden="true">
+
+    <div class="section-head">
+      <span class="section-tag">💖 solo para ti</span>
+      <h2 class="section-title">100 cosas que amo de ti</h2>
+      <p class="section-sub">Las escribí todas, una por una, para que las tengas siempre</p>
+    </div>
+
+    <div class="download-card">
+      <div class="download-glow"></div>
+      <div class="download-glow download-glow--2"></div>
+
+      <div class="download-top">
+        <div class="download-papers">
+          <span class="dp dp1"></span><span class="dp dp2"></span><span class="dp dp3"></span>
+        </div>
+        <div class="download-icon-circle">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" width="32" height="32">
+            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+            <polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/>
+          </svg>
+          <span class="download-icon-badge">💗</span>
+        </div>
+      </div>
+
+      <div class="download-body">
+        <span class="download-tag">✏️ escrito a mano, con amor</span>
+        <h3 class="download-title">100 Razones,<br><em>en tus manos</em></h3>
+        <p class="download-desc">Cada una escrita pensando solo en ti. Descárgalas y léelas cuando quieras recordar cuánto te amo.</p>
+        <button class="download-btn" onclick="downloadPDF()">
+          <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+          <span>Descargar </span>
+          <span class="download-btn-shine"></span>
+        </button>
+        <p class="download-hint">100 cosas · hecho con amor ✦</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════════
+       SECCIÓN 5 · PLAYLIST
+  ══════════════════════════════════════════════ -->
+  <section id="playlist" class="section playlist-section">
+    <img class="deco-float df-playlist-l" src="icon_bt21/icons8-bt21-100-3.png" alt="" aria-hidden="true">
+    <img class="deco-float df-playlist-r" src="icon_bt21/icons8-bt21-100-4.png" alt="" aria-hidden="true">
+
+    <div class="section-head section-head--light">
+      <span class="section-tag">🎵 con toda mi alma</span>
+      <h2 class="section-title">Canciones que te dedico</h2>
+      <p class="section-sub">Cada nota lleva un pedacito de lo que siento</p>
+    </div>
+
+    <div class="vinyl-stage">
+      <!-- CANCIÓN 1 -->
+      <div class="song-card song-card--left" id="song-card-0" data-song="0">
+        <button class="expand-btn" onclick="expandCard(0)" title="Ver dedicatoria" aria-label="Ver dedicatoria">
+          <svg id="expand-icon-0" viewBox="0 0 24 24" width="15" height="15" fill="none">
+            <path d="M12 3 L13.2 8.5 L18 7 L14.5 11 L19 13 L13.8 13.8 L15 19 L12 15.2 L9 19 L10.2 13.8 L5 13 L9.5 11 L6 7 L10.8 8.5 Z" fill="currentColor" opacity="0.9"/>
+          </svg>
+        </button>
+        <div class="vinyl-wrap">
+          <div class="vinyl-disc" id="vinyl-0" style="background-image: url('img/Tacones.png')"></div>
+        </div>
+        <div class="song-info">
+          <span class="song-tag-inner">♪ Para cuando me enamoro de ti</span>
+          <h3>Tacones Rojos</h3>
+          <p>Sebastián Yatra</p>
+          <div class="song-waves" id="waves-0">
+            <span></span><span></span><span></span><span></span><span></span>
+            <span></span><span></span><span></span><span></span><span></span>
+          </div>
+          <button class="play-btn" onclick="toggleSpotify(0)">
+            <span id="play-icon-0">▶ Reproducir</span>
+          </button>
+          <audio id="audio-0" src="img/taconesrojos.m4a"></audio>
+        </div>
+        <div class="song-dedicatoria" id="ded-0">
+          <p class="ded-title">¿Por qué te dedico esta canción?</p>
+          <p class="ded-text">Cada vez que escucho <em>Tacones Rojos</em> Pienso en ti. Con cada parte de la canción me siento identificado, porque tú eres ese sol del que hablan, tú eres la niña de mis ojos, y te encontré y nos enamoramos de la manera menos esperada, y desde que estás en mi vida todo es mucho más alegre, feliz y bonito. Eres mi persona favorita y esta canción describe mucho de lo que siento.</p>
+          <span class="ded-firma">— Para ti, siempre 🌹</span>
+        </div>
+      </div>
+
+      <!-- CANCIÓN 2 -->
+      <div class="song-card song-card--right" id="song-card-1" data-song="1">
+        <button class="expand-btn" onclick="expandCard(1)" title="Ver dedicatoria" aria-label="Ver dedicatoria">
+          <svg id="expand-icon-1" viewBox="0 0 24 24" width="15" height="15" fill="none">
+            <path d="M12 3 L13.2 8.5 L18 7 L14.5 11 L19 13 L13.8 13.8 L15 19 L12 15.2 L9 19 L10.2 13.8 L5 13 L9.5 11 L6 7 L10.8 8.5 Z" fill="currentColor" opacity="0.9"/>
+          </svg>
+        </button>
+        <div class="vinyl-wrap">
+          <div class="vinyl-disc" id="vinyl-1" style="background-image: url('img/Dia.png')"></div>
+        </div>
+        <div class="song-info">
+          <span class="song-tag-inner">♪ Porque pienso en ti todos los días</span>
+          <h3>Día tras Día</h3>
+          <p>Andrés Cepeda</p>
+          <div class="song-waves" id="waves-1">
+            <span></span><span></span><span></span><span></span><span></span>
+            <span></span><span></span><span></span><span></span><span></span>
+          </div>
+          <button class="play-btn" onclick="toggleSpotify(1)">
+            <span id="play-icon-1">▶ Reproducir</span>
+          </button>
+          <audio id="audio-1" src="img/diatrasdia.m4a"></audio>
+        </div>
+        <div class="song-dedicatoria" id="ded-1">
+          <p class="ded-title">¿Por qué te dedico esta canción?</p>
+          <p class="ded-text"><em>Día tras Día</em> de Andrés Cepeda, Te la dedico porque describe exactamente lo que significas para mí y lo que siento cuando estoy a tu lado. La vida a veces puede ser difícil y, como dice la canción, "salir al mundo es como caminar en medio de una guerra", pero contigo todo cambia, "a tu lado todo es más seguro porque encuentro paz". Eres mi refugio y el lugar donde me siento completamente a salvo.</p>
+          <span class="ded-firma">— Dia tras Dia, junto a ti 💛</span>
+        </div>
+      </div>
+
+      <!-- CANCIÓN 3 -->
+      <div class="song-card song-card--center" id="song-card-2" data-song="2">
+        <button class="expand-btn" onclick="expandCard(2)" title="Ver dedicatoria" aria-label="Ver dedicatoria">
+          <svg id="expand-icon-2" viewBox="0 0 24 24" width="15" height="15" fill="none">
+            <path d="M12 3 L13.2 8.5 L18 7 L14.5 11 L19 13 L13.8 13.8 L15 19 L12 15.2 L9 19 L10.2 13.8 L5 13 L9.5 11 L6 7 L10.8 8.5 Z" fill="currentColor" opacity="0.9"/>
+          </svg>
+        </button>
+        <div class="vinyl-wrap">
+          <div class="vinyl-disc" id="vinyl-2" style="background-image: url('img/Something.png')"></div>
+        </div>
+        <div class="song-info">
+          <span class="song-tag-inner">♪ Porque hay algo especial en ti</span>
+          <h3>Something About You</h3>
+          <p>Eyedress</p>
+          <div class="song-waves" id="waves-2">
+            <span></span><span></span><span></span><span></span><span></span>
+            <span></span><span></span><span></span><span></span><span></span>
+          </div>
+          <button class="play-btn" onclick="toggleSpotify(2)">
+            <span id="play-icon-2">▶ Reproducir</span>
+          </button>
+          <audio id="audio-2" src="img/something.m4a"></audio>
+        </div>
+        <div class="song-dedicatoria" id="ded-2">
+          <p class="ded-title">¿Por qué te dedico esta canción?</p>
+          <p class="ded-text">Hay algo en ti que no sé nombrar. <em>Something About You</em> te la dedico ya que tiene una vibra mágica que me recuerda a ti. No importa a dónde vayamos o lo que hagamos, el simple hecho de estar a tu lado ya hace que todo sea especial. Tienes algo único que me atrapa.
+
+Para mí, eres perfecta: 'She looks just like a dream, the prettiest girl I've ever seen'. Contigo veo un futuro real y me encanta la idea de cuidarte y quererte siempre. Tienes algo tan especial que me hace querer quedarme a tu lado para toda la vida.</p>
+          <span class="ded-firma">— Ese "algo" eres tú ✨</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Botón playlist de Spotify -->
+    <a class="spotify-playlist-btn"
+       href="https://open.spotify.com/playlist/7iGCQZvH42si6chPTcJvoO?si=Vh_5wxK7RauYoTd5GUtljA"
+       target="_blank" rel="noopener">
+      <svg class="spotify-icon" viewBox="0 0 24 24" fill="currentColor" width="22" height="22">
+        <path d="M12 0C5.373 0 0 5.373 0 12s5.373 12 12 12 12-5.373 12-12S18.627 0 12 0zm5.516 17.332a.75.75 0 0 1-1.031.248c-2.824-1.727-6.376-2.117-10.566-1.159a.75.75 0 1 1-.334-1.462c4.584-1.047 8.516-.596 11.682 1.34a.75.75 0 0 1 .249 1.033zm1.47-3.27a.937.937 0 0 1-1.288.308c-3.23-1.985-8.152-2.561-11.974-1.402a.937.937 0 0 1-.543-1.79c4.364-1.324 9.786-.682 13.497 1.597a.937.937 0 0 1 .308 1.287zm.126-3.404C15.3 8.39 8.88 8.175 5.23 9.261a1.125 1.125 0 0 1-.65-2.152c4.218-1.274 11.232-1.028 15.667 1.617a1.125 1.125 0 1 1-1.135 1.932z"/>
+      </svg>
+      <div class="spotify-btn-text">
+        <span class="spotify-btn-label">Mas canciones que te dedico</span>
+        <span class="spotify-btn-sub">Una playlist para ti 🎵</span>
+      </div>
+      <svg class="spotify-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" width="18" height="18">
+        <path d="M7 17L17 7M17 7H7M17 7v10"/>
+      </svg>
+    </a>
+  </section>
+
+  <!-- ══════════════════════════════════════════
+       SECCIÓN 6 · CONTADOR
+  ══════════════════════════════════════════════ -->
+  <section id="magic" class="section magic-section">
+    <img class="deco-float df-magic-l" src="icon_bt21/icons8-bt21-100-5.png" alt="" aria-hidden="true">
+    <img class="deco-float df-magic-r" src="Valo_ico/iso_clove.png"          alt="" aria-hidden="true">
+    <div class="magic-glow"></div>
+    <div class="magic-glow magic-glow--2"></div>
+
+    <div class="section-head section-head--light">
+      <span class="section-tag">⏱ el tiempo importa</span>
+      <h2 class="section-title">Contando cada segundo<br><em>contigo</em></h2>
+    </div>
+
+    <div class="counter-grid">
+      <div class="counter-card">
+        <div class="counter-inner">
+          <span class="counter-num" id="c-days">0</span>
+          <span class="counter-label">Días</span>
+        </div>
+      </div>
+      <div class="counter-card">
+        <div class="counter-inner">
+          <span class="counter-num" id="c-hours">0</span>
+          <span class="counter-label">Horas</span>
+        </div>
+      </div>
+      <div class="counter-card">
+        <div class="counter-inner">
+          <span class="counter-num" id="c-minutes">0</span>
+          <span class="counter-label">Minutos</span>
+        </div>
+      </div>
+      <div class="counter-card">
+        <div class="counter-inner">
+          <span class="counter-num" id="c-seconds">0</span>
+          <span class="counter-label">Segundos</span>
+        </div>
+      </div>
+    </div>
+    <p class="counter-since">Desde que el 27 de marzo de 2026 cambió mi vida para siempre…</p>
+  </section>
+
+  <!-- ══════════════════════════════════════════
+       SECCIÓN 7 · CARTA FINAL
+  ══════════════════════════════════════════════ -->
+  <section id="pregunta-entrada" class="section pregunta-section">
+    <div class="pregunta-glow"></div>
+    <img class="deco-float df-preg-l" src="Valo_ico/clove_angry.png"         alt="" aria-hidden="true">
+    <img class="deco-float df-preg-r" src="icon_bt21/icons8-bt21-100-2.png"  alt="" aria-hidden="true">
+
+    <div class="pregunta-inner">
+      <div class="pregunta-ornament">✦ ✦ ✦</div>
+      <p class="pregunta-eyebrow">Antes de cerrar esta historia…</p>
+      <h2 class="pregunta-title">Una última<br><em>carta para ti</em></h2>
+
+      <div class="final-letter" id="final-letter">
+        <span class="final-letter-corner final-letter-corner--tl">✦</span>
+        <span class="final-letter-corner final-letter-corner--tr">✦</span>
+        <span class="final-letter-corner final-letter-corner--bl">✦</span>
+        <span class="final-letter-corner final-letter-corner--br">✦</span>
+        <div class="final-letter-seal">💌</div>
+        <span class="final-letter-fold"></span>
+        <span class="final-letter-fold final-letter-fold--2"></span>
+        <p class="final-letter-text" id="final-letter-text"></p>
+      </div>
+
+      <div class="pregunta-btn-wrap" id="pregunta-btn-wrap">
+        <button class="pregunta-btn" id="open-proposal-btn" onclick="openProposal()">
+          <span class="pregunta-btn-icon">💌</span>
+          <span class="pregunta-btn-text">Abrir la pregunta final</span>
+          <span class="pregunta-btn-ring"></span>
+          <span class="pregunta-btn-ring pregunta-btn-ring--2"></span>
+        </button>
+      </div>
+      <p class="pregunta-firma">— Para ti, solo para ti, Sofía —</p>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════════
+       SECCIÓN FINAL · CIERRE CINEMATOGRÁFICO
+  ══════════════════════════════════════════════ -->
+  <section id="finale" class="section finale-section">
+    <canvas id="finale-canvas" class="finale-canvas"></canvas>
+    <div class="finale-content">
+      <div class="finale-lines">
+        <p class="finale-line fl-1">Y si algún día olvidas cuánto te amo…</p>
+        <p class="finale-line fl-2">vuelve aquí.</p>
+        <p class="finale-line fl-3">Yo habré dejado una parte de mí<br>esperando por ti.</p>
+      </div>
+      <div class="finale-sig">
+        <span class="finale-sig-dash"></span>
+        <span class="finale-sig-heart">♡</span>
+        <span class="finale-sig-dash finale-sig-dash--r"></span>
+      </div>
+      <!-- Acceso secreto a la cápsula: discreto, casi invisible -->
+      <button class="capsula-secret-btn" onclick="openCapsula()" title="" aria-label="Algo especial">🎙</button>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════════
+       OVERLAY · LA GRAN PREGUNTA  (NO CAMBIAR)
+  ══════════════════════════════════════════════ -->
+  <div id="proposal-overlay" class="proposal-overlay hidden">
+    <div class="proposal-stars" id="proposal-stars"></div>
+    <div class="proposal-vignette"></div>
+    <button class="proposal-close" onclick="closeProposal()" title="Volver" aria-label="Volver">
+      <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+        <path d="M18 6L6 18M6 6l12 12"/>
+      </svg>
+    </button>
+    <div class="proposal-content">
+      <div class="proposal-locket">
+        <div class="proposal-locket-ring"></div>
+        <div class="proposal-locket-ring proposal-locket-ring--2"></div>
+        <span class="proposal-locket-icon">💌</span>
+      </div>
+      <p class="proposal-eyebrow">El momento más importante</p>
+      <h2 class="proposal-question">Laura Sofía,<br><em>¿Quieres ser<br>mi novia?</em></h2>
+      <p class="proposal-subtitle">
+        Desde el 27 de marzo de 2026, cada día a tu lado ha sido el mejor regalo.<br>
+        Hoy, el 27 de junio de 2026, quiero que seamos oficialmente uno.
+      </p>
+      <div class="proposal-btns">
+        <button class="yes-btn" onclick="handleYes()">
+          <span class="yes-btn-ring"></span>
+          <span class="yes-btn-ring yes-btn-ring--2"></span>
+          <span class="yes-heart">💗</span>
+          <span>Sí, quiero</span>
+        </button>
+        <button class="no-btn" id="no-btn">no, todavía no</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- CORAZÓN CRECIENTE (NO CAMBIAR) -->
+  <div id="heart-explosion" class="heart-explosion hidden">
+    <svg id="heart-svg" class="heart-explosion-svg" viewBox="0 0 100 100">
+      <defs>
+        <linearGradient id="heartGradExplosion" x1="5" y1="2" x2="95" y2="88" gradientUnits="userSpaceOnUse">
+          <stop offset="0%" stop-color="#f2a7b8"/><stop offset="100%" stop-color="#c0394b"/>
+        </linearGradient>
+      </defs>
+      <path d="M50 88 C20 65, 5 45, 5 28 C5 10, 20 2, 35 2 C42 2, 48 6, 50 14 C52 6, 58 2, 65 2 C80 2, 95 10, 95 28 C95 45, 80 65, 50 88Z" fill="url(#heartGradExplosion)"/>
+    </svg>
+    <div id="heart-flash" class="heart-explosion-flash"></div>
+  </div>
+
+  <!-- MODAL CELEBRACIÓN -->
+  <div id="celebration-modal" class="modal hidden">
+    <div class="modal-overlay" onclick="closeModal()"></div>
+    <div class="modal-card modal-card--final">
+      <div class="modal-glow"></div>
+      <div class="modal-glow modal-glow--2"></div>
+      <div class="modal-confetti">
+        <span>✦</span><span>♡</span><span>✧</span><span>♥</span><span>✦</span><span>✧</span><span>♡</span>
+      </div>
+      <span class="modal-deco modal-deco--tl">✦</span>
+      <span class="modal-deco modal-deco--tr">✧</span>
+      <p class="modal-eyebrow">El momento que esperaba</p>
+      <div class="modal-photo-frame">
+        <div class="modal-photo-ring"></div>
+        <div class="modal-photo-wrap">
+          <img src="img/isoxclove.png" alt="Nosotros" class="modal-photo">
+        </div>
+        <span class="modal-photo-charm modal-photo-charm--1">💗</span>
+        <span class="modal-photo-charm modal-photo-charm--2">✦</span>
+        <img class="modal-valo-deco" src="Valo_ico/iso_love.png" alt="">
+      </div>
+      <h2 class="modal-title">¡Dijiste que <em>SÍ</em>! 🥂</h2>
+      <div class="modal-divider"><span>♥</span></div>
+      <p class="modal-text">
+        Desde hoy, <strong>Laura Sofía Lizcano Pérez</strong>, eres oficialmente
+        la persona más importante de mi vida, Mi Novia.<br><br>
+        Te prometo quererte de ahora en adelante estar siempre junto a ti
+        amarte, respetarte y quererte para toda la vida, te amo novia mia. 💌
+      </p>
+      <div class="modal-date-stamp">
+        <span class="modal-date-icon">🌸</span>
+        <span>27 de Junio, 2026</span>
+      </div>
+      <button class="modal-final-btn" onclick="closeModal()">
+        <span>¡Gracias por decir que sí!</span>
+        <span class="modal-final-btn-heart">❤️</span>
+        <span class="modal-final-btn-shine"></span>
+      </button>
+    </div>
+  </div>
+
+
+  <!-- ══════════════════════════════════════════
+       CÁPSULA DEL TIEMPO · OVERLAY
+  ══════════════════════════════════════════════ -->
+  <div id="capsula-overlay" class="capsula-overlay hidden">
+    <canvas id="capsula-canvas" class="capsula-canvas"></canvas>
+
+    <button class="capsula-close" onclick="closeCapsula()">
+      <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round">
+        <path d="M18 6L6 18M6 6l12 12"/>
+      </svg>
+    </button>
+
+    <div class="capsula-content">
+      <p class="capsula-from">Miguel   → Laura Sofía ✦</p>
+
+      <p class="capsula-intro">
+        Si estás escuchando esto, probablemente me extrañas…<br>
+        así que quería acompañarte un ratito ❤️
+      </p>
+
+      <audio id="capsula-audio" src="img/audio_mio.ogg" preload="metadata"></audio>
+
+      <div class="capsula-player">
+        <!-- Arte -->
+        <div class="capsula-art">
+          <div class="capsula-art-glow"></div>
+          <div class="capsula-art-ring cap-ring-1"></div>
+          <div class="capsula-art-ring cap-ring-2"></div>
+          <div class="capsula-art-ring cap-ring-3"></div>
+          <span class="capsula-art-icon">💌</span>
+        </div>
+
+        <!-- Nombre de pista -->
+        <div class="capsula-track-info">
+          <p class="capsula-track-name">Un mensaje para ti</p>
+          <p class="capsula-track-sub">Solo cuando me extrañes</p>
+        </div>
+
+        <!-- Visualizador -->
+        <div class="capsula-viz" id="capsula-viz">
+          <span></span><span></span><span></span><span></span><span></span>
+          <span></span><span></span><span></span><span></span><span></span>
+          <span></span><span></span><span></span>
+        </div>
+
+        <!-- Botón play -->
+        <button class="capsula-play-btn" id="capsula-play-btn" onclick="toggleCapsulaAudio()">
+          <svg id="capsula-play-icon" viewBox="0 0 24 24" fill="currentColor" width="30" height="30">
+            <path d="M8 5v14l11-7z"/>
+          </svg>
+        </button>
+
+        <!-- Barra de progreso -->
+        <div class="capsula-prog-wrap">
+          <div class="capsula-prog-bar" id="capsula-progress">
+            <div class="capsula-prog-fill" id="capsula-fill"></div>
+            <div class="capsula-prog-thumb" id="capsula-thumb"></div>
+          </div>
+          <div class="capsula-times">
+            <span id="capsula-current">0:00</span>
+            <span id="capsula-duration">5:18</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Mensaje final (aparece cuando termina el audio) -->
+      <p class="capsula-end-msg" id="capsula-end-msg">
+        Gracias por escucharme.<br>Yo también te extraño ❤️
+      </p>
+    </div>
+  </div>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
